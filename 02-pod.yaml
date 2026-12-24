@@ -4,8 +4,8 @@ metadata:
   name: nginx
   namespace: roboshop
   labels:
-    name: nginx
     project: roboshop
+    component: frontend
     environment: dev
 spec:
   containers:
