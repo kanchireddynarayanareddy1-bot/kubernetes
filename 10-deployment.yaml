@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+  labels:
+    name: roboshop
+    environment: dev
+    purpose: de
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      project: roboshop
+      environment: dev
+      purpose: re   
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        environment: dev
+        purpose: re
+    spec:    
+      containers:
+      - name: nginx 
+        image: nginx       

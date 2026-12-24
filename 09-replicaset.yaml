@@ -1,25 +1,25 @@
 apiVersion: apps/v1
-kind: ReplicaSet
+kind: Deployment
 metadata:
-  name: nginx-replicaset
+  name: nginx-deployment
   labels:
     name: roboshop
     environment: dev
-    purpose: re
+    purpose: de
 spec:
   replicas: 3
   selector:
     matchLabels:
       project: roboshop
       environment: dev
-      purpose: re   
+      purpose: de   
   template:
     metadata:
       labels:
         project: roboshop
         environment: dev
-        purpose: re
+        purpose: de
     spec:    
       containers:
       - name: nginx 
-        image: nginx:stable-trixie-perl        
+        image: nginx        
