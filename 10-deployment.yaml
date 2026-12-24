@@ -12,14 +12,14 @@ spec:
     matchLabels:
       project: roboshop
       environment: dev
-      purpose: re   
+      purpose: de   
   template:
     metadata:
       labels:
         project: roboshop
         environment: dev
-        purpose: re
+        purpose: de
     spec:    
       containers:
       - name: nginx 
-        image: nginx:latest       
+        image: nginx      
