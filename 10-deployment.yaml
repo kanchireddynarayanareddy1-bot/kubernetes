@@ -22,4 +22,18 @@ spec:
     spec:    
       containers:
       - name: nginx 
-        image: nginx      
+        image: nginx   
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service
+spec:
+  type: LoadBalancer
+  selector:
+    project: roboshop
+    environment: dev
+    purpose: de  
+  ports:
+    - protocol: TCP
+      port: 80 #service port
